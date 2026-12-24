@@ -29,10 +29,7 @@ I led development of POF, the University of Aveiro's platform for microcredentia
 
 The search behind the course agent, benchmarked over 13,939 skills. The best pipeline improved ranking quality (nDCG@10) by **55%** in Portuguese and **37%** in English over keyword search.
 
-<a href="https://github.com/Toja-Ferreira/esco-skill-linker"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Toja-Ferreira/esco-skill-linker/main/results/figures/systems_dark.svg">
-<img src="https://raw.githubusercontent.com/Toja-Ferreira/esco-skill-linker/main/results/figures/systems_light.svg" width="640" alt="Bar chart of nDCG@10 by system. Portuguese rises from 0.266 with BM25 to 0.412 with DeepSeek reranking; English from 0.325 to 0.446.">
-</picture></a>
+<a href="https://github.com/Toja-Ferreira/esco-skill-linker"><img src="results-chart.svg" width="640" alt="Bar chart of nDCG@10 by system. Portuguese rises from 0.266 with BM25 to 0.412 with DeepSeek reranking; English from 0.325 to 0.446."></a>
 
 `BM25` `EmbeddingGemma` `Qwen3` `DeepSeek`
 
